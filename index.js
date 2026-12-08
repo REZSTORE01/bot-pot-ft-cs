@@ -1,0 +1,1 @@
+console.log("BOT POT FT CS BERHASIL DIJALANKAN");
