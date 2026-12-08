@@ -1,0 +1,14 @@
+
+{
+  "name": "bot-pot-ft-cs",
+  "version": "1.0.0",
+  "description": "BOT POT FT CS",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0",
+    "axios": "^1.7.9"
+  }
+}
